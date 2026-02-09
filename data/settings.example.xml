@@ -1,0 +1,53 @@
+<?xml version="1.1" ?>
+<settings>
+    <global>
+        <!-- Position on screen where toasts will appear -->
+        <!-- X coordinate (horizontal position) -->
+        <!-- Y coordinate (vertical position) -->
+        <position>
+            <x>960</x>
+            <y>400</y>
+        </position>
+
+        <!-- Font settings for toast text -->
+        <!-- name: Font name (e.g., "consolas", "arial", "verdana") -->
+        <!-- size: Font size in pixels -->
+        <font>
+            <name>consolas</name>
+            <size>24</size>
+        </font>
+
+        <!-- Display timing and animation settings -->
+        <!-- duration: How long the toast stays visible (in seconds) -->
+        <!-- enter_ms: Animation time for sliding in (in milliseconds) -->
+        <!-- exit_ms: Animation time for sliding out (in milliseconds) -->
+        <!-- width: Width of the toast area (in pixels) -->
+        <display>
+            <duration>3.0</duration>
+            <enter_ms>250</enter_ms>
+            <exit_ms>200</exit_ms>
+            <width>400</width>
+        </display>
+
+        <!-- Text color (RGB values, 0-255) -->
+        <!-- Default: Red (255, 80, 80) -->
+        <!-- Example: Yellow (255, 226, 8) -->
+        <color>
+            <r>255</r>
+            <g>80</g>
+            <b>80</b>
+        </color>
+
+        <!-- Background behind text -->
+        <!-- alpha: Transparency (0-255, higher = more opaque) -->
+        <!-- visible: Show/hide background (true/false) -->
+        <background>
+            <alpha>160</alpha>
+            <visible>true</visible>
+        </background>
+
+        <!-- Debug mode: Enable debug output in chat -->
+        <!-- Set to true to see detailed logging -->
+        <debug>false</debug>
+    </global>
+</settings>
